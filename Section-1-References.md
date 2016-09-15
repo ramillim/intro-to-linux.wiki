@@ -1,5 +1,7 @@
-### Filesystem Hierarchy Standard
+### Filesystem Hierarchy
 [https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard#Directory_structure](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard#Directory_structure)
+[http://www.tldp.org/LDP/Linux-Filesystem-Hierarchy/html/c23.html]
+(http://www.tldp.org/LDP/Linux-Filesystem-Hierarchy/html/c23.html)
 
 ### The /dev directory
 [http://www.tldp.org/LDP/sag/html/dev-fs.html](http://www.tldp.org/LDP/sag/html/dev-fs.html)
