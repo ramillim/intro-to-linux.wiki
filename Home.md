@@ -8,7 +8,7 @@ http://cb.vu/unixtoolbox.xhtml
 ### Log and replay your terminal commands and output
 http://www.tecmint.com/record-and-replay-linux-terminal-session-commands-using-script/
 
-### Logging your output
+### Logging your commands and output
 ```
 Start a new script:
 $ script <output file name>
