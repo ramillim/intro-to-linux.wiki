@@ -2,6 +2,9 @@ This wiki contains additional references and examples for the Linux training.
 
 ## General useful stuff:
 
+### Unix Toolbox reference guide
+[http://cb.vu/unixtoolbox.xhtml](http://cb.vu/unixtoolbox.xhtml)
+
 ### Log and replay your terminal commands and output
 [http://www.tecmint.com/record-and-replay-linux-terminal-session-commands-using-script/](http://www.tecmint.com/record-and-replay-linux-terminal-session-commands-using-script/)
 
