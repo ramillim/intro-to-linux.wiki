@@ -27,3 +27,6 @@ $ exit
 
 ### Practical Unix courses/lectures
 [http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=PracticalUnix](http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=PracticalUnix)
+
+### Interactive Training and eBook
+[http://linuxcommand.org/index.php](http://linuxcommand.org/index.php)
