@@ -38,3 +38,6 @@ http://linuxcommand.org/index.php
 ### Linux tips on Twitter
 https://twitter.com/climagic
 https://twitter.com/unixtooltip
+
+### Setting up a Linux VM with Chef, Vagrant, and VirtualBox
+https://learn.chef.io/tutorials/learn-the-basics/rhel/virtualbox/set-up-a-machine-to-manage/
