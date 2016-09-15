@@ -1,0 +1,2 @@
+### Difference between ls and dir
+[https://askubuntu.com/questions/103913/difference-between-dir-and-ls-terminal-commands](https://askubuntu.com/questions/103913/difference-between-dir-and-ls-terminal-commands)
