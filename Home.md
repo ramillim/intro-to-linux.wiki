@@ -8,10 +8,7 @@ http://cb.vu/unixtoolbox.xhtml
 ### Log and replay your terminal commands and output
 http://www.tecmint.com/record-and-replay-linux-terminal-session-commands-using-script/
 
-### Linux tips on Twitter
-https://twitter.com/climagic
-https://twitter.com/unixtooltip
-
+### Logging your output
 ```
 Start a new script:
 $ script <output file name>
@@ -37,3 +34,7 @@ http://openclassroom.stanford.edu/MainFolder/CoursePage.php?course=PracticalUnix
 
 ### Interactive Training and eBook
 http://linuxcommand.org/index.php
+
+### Linux tips on Twitter
+https://twitter.com/climagic
+https://twitter.com/unixtooltip
